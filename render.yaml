@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: typingmind
+    env: node
+    buildCommand: "yarn install"
+    startCommand: "npx serve -s src -l $PORT"
+    plan: free
